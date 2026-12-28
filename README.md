@@ -24,3 +24,30 @@ Explore the dashboards below. Each has its own dedicated README with more detail
     -   **Drill-Through:** To navigate from a high-level summary to a contextual, detailed view.
 
 [**View Full Project 1 Details (README)**](/Data_Jobs_V1/README.md)
+
+## Dashboard Overview (Version 2.0 - Single Page Focus)
+
+![Dashboard Page 1](/images/Project2_Page1.png)
+
+## Skills Showcased
+
+This project put key Power BI features into practice. Here's what we mastered:
+
+* 🎨 Advanced Dashboard Design (Single-Page UX & Optimisation)
+* ⚙️ Complex Power Query Transformations.
+* 🔗 Star Schema Modeling Principles.
+* 🧮 Explicit Dax Measures (e.g CALCULATE, context modifiers).
+* **📊 Dynamic Visualisations (Driven by Parameters/Slicers)
+* ⚙️ Field & Numeric Parameter Implementation for ' What-if' Analysis. 
+* 🗺️ Enhanced Geospatial Insights
+* 🔢 Advanced Card Visualisations.
+*    Optimised Slicers & Advanced Cross-Filtering Techniques.
+*    Report Performance Considerations.
+
+[**View Full Project 2 Details (README)**](/Data_Jobs_V2/README.md)
+
+---
+
+## About This Portfolio
+
+Each dashboard linked above has its own detailed 'README.md' file within its respective project folder. These offer deeper insights into the project objectives, data sources,specific PowerBI techniques employed, and a closer look at the dashboard build.
